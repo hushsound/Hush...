@@ -59,7 +59,9 @@ $\color{#FFDE37}{\text{🍂It's autumn!🍂}}$ <br>
 <a href="https://flowergame.net/view/1143819"><img src="https://img.flowergame.net/1143819.png" alt="Visit my Pumpkin in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1145268"><img src="https://img.flowergame.net/1145268.png" alt="Visit my Marigold in Flowergame!" /></a>
 <br>
-🍂🎃 $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ 🎃🍂<br>
+  <a href="https://flowergame.net/view/1161252"><img src="https://img.flowergame.net/1161252.png" alt="Visit my Jack-o&#039;lantern in Flowergame!" /></a><a href="https://flowergame.net/view/1161246"><img src="https://img.flowergame.net/1161246.png" alt="Visit my Jack-o&#039;lantern in Flowergame!" /></a>
+<br>
+🍂 $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ 🍂<br>
 </p>
   <p><a href="https://flowergame.net/view/1143944">
   <img alt="Visit my Cornflower in Flowergame!" src="https://img.flowergame.net/1143944.png" />
