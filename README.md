@@ -40,12 +40,11 @@ me a little happy.</p>
 
 <p>
 <a href="https://flowergame.net/view/1146005"><img src="https://img.flowergame.net/1146005.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
-   
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/71teCGt.gif">
   <img src="https://imgur.com/71teCGt.gif" width="115">
 </picture><a href="https://flowergame.net/view/1145816"><img src="https://img.flowergame.net/1145816.png" alt="Visit my Christmas Tree in Flowergame!" /></a><br>
-$\color{#A0DAFF}{\text{❄️It's winter!❄️}}$ <br>
+$\color{#5ED2FF}{\text{❄️It's winter!❄️}}$ <br>
   $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$<br>
 <a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1145820"><img src="https://img.flowergame.net/1145820.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
@@ -59,6 +58,8 @@ $\color{#A0DAFF}{\text{❄️It's winter!❄️}}$ <br>
 <a href="https://flowergame.net/view/1146774"><img src="https://img.flowergame.net/1146774.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
   <a href="https://flowergame.net/view/1143443"><img src="https://img.flowergame.net/1143443.png" alt="Visit my Snowdrop in Flowergame!" /></a>
 <br>
+  <a href="https://flowergame.net/view/1162433"><img src="https://img.flowergame.net/1162433.png" alt="Visit my Christmas Star in Flowergame!" /></a>
+  <a href="https://flowergame.net/view/1162435"><img src="https://img.flowergame.net/1162435.png" alt="Visit my Christmas Star in Flowergame!" /></a>
 <br>
 ❄️ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ ❄️<br>
 </p>
