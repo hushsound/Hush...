@@ -39,27 +39,27 @@ that people will interact with me...</p>
 me a little happy.</p>
 
 <p>
-<a href="https://flowergame.net/view/1151931"><img src="https://img.flowergame.net/1151931.png" alt="Visit my Easter Egg in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1146005"><img src="https://img.flowergame.net/1146005.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
    
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/tZr1dKc.gif">
-  <img src="https://i.imgur.com/tZr1dKc.gif" width="115">
-</picture><a href="https://flowergame.net/view/1152925"><img src="https://img.flowergame.net/1152925.png" alt="Visit my Easter Egg in Flowergame!" /></a><br>
+  <img src="https://imgur.com/71teCGt" width="115">
+</picture><a href="https://flowergame.net/view/1145816"><img src="https://img.flowergame.net/1145816.png" alt="Visit my Christmas Tree in Flowergame!" /></a><br>
 $\color{#FFDE37}{\text{🍂It's autumn!🍂}}$ <br>
   $\color{#FFDE37}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$<br>
-<a href="https://flowergame.net/view/1145268"><img src="https://img.flowergame.net/1145268.png" alt="Visit my Marigold in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1143816"><img src="https://img.flowergame.net/1143816.png" alt="Visit my Pumpkin in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1159560"><img src="https://img.flowergame.net/1159560.png" alt="Visit my Flaming Katy in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1146433"><img src="https://img.flowergame.net/1146433.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
 <br>
-<a href="https://flowergame.net/view/1144063"><img src="https://img.flowergame.net/1144063.png" alt="Visit my Pumpkin in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1144478"><img src="https://img.flowergame.net/1144478.png" alt="Visit my Jack-o&#039;lantern in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1143512"><img src="https://img.flowergame.net/1143512.png" alt="Visit my Pumpkin in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1162432"><img src="https://img.flowergame.net/1162432.png" alt="Visit my Christmas Star in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1145820"><img src="https://img.flowergame.net/1145820.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1162434"><img src="https://img.flowergame.net/1162434.png" alt="Visit my Christmas Star in Flowergame!" /></a>
 <br>
-<a href="https://flowergame.net/view/1159560"><img src="https://img.flowergame.net/1159560.png" alt="Visit my Flaming Katy in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1143819"><img src="https://img.flowergame.net/1143819.png" alt="Visit my Pumpkin in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1145268"><img src="https://img.flowergame.net/1145268.png" alt="Visit my Marigold in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1142512"><img src="https://img.flowergame.net/1142512.png" alt="Visit my Spring Snowflake in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1146774"><img src="https://img.flowergame.net/1146774.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1142512"><img src="https://img.flowergame.net/1142512.png" alt="Visit my Spring Snowflake in Flowergame!" /></a>
 <br>
-  <a href="https://flowergame.net/view/1161252"><img src="https://img.flowergame.net/1161252.png" alt="Visit my Jack-o&#039;lantern in Flowergame!" /></a><a href="https://flowergame.net/view/1161246"><img src="https://img.flowergame.net/1161246.png" alt="Visit my Jack-o&#039;lantern in Flowergame!" /></a>
+  <a href="https://flowergame.net/view/1143443"><img src="https://img.flowergame.net/1143443.png" alt="Visit my Snowdrop in Flowergame!" /></a>
 <br>
 🍂 $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ 🍂<br>
 </p>
