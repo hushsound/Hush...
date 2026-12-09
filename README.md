@@ -42,26 +42,25 @@ me a little happy.</p>
 <a href="https://flowergame.net/view/1146005"><img src="https://img.flowergame.net/1146005.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
    
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/tZr1dKc.gif">
-  <img src="https://imgur.com/71teCGt" width="115">
+  <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/71teCGt.gif">
+  <img src="https://imgur.com/71teCGt.gif" width="115">
 </picture><a href="https://flowergame.net/view/1145816"><img src="https://img.flowergame.net/1145816.png" alt="Visit my Christmas Tree in Flowergame!" /></a><br>
-$\color{#FFDE37}{\text{🍂It's autumn!🍂}}$ <br>
-  $\color{#FFDE37}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$<br>
+$\color{#A0DAFF}{\text{❄️It's winter!❄️}}$ <br>
+  $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$<br>
 <a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1146433"><img src="https://img.flowergame.net/1146433.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1145820"><img src="https://img.flowergame.net/1145820.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
 <br>
 <a href="https://flowergame.net/view/1162432"><img src="https://img.flowergame.net/1162432.png" alt="Visit my Christmas Star in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1145820"><img src="https://img.flowergame.net/1145820.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
+<a href="https://flowergame.net/view/1146433"><img src="https://img.flowergame.net/1146433.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1162434"><img src="https://img.flowergame.net/1162434.png" alt="Visit my Christmas Star in Flowergame!" /></a>
 <br>
-<a href="https://flowergame.net/view/1142512"><img src="https://img.flowergame.net/1142512.png" alt="Visit my Spring Snowflake in Flowergame!" /></a>
+  <a href="https://flowergame.net/view/1143443"><img src="https://img.flowergame.net/1143443.png" alt="Visit my Snowdrop in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1146774"><img src="https://img.flowergame.net/1146774.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
-<a href="https://flowergame.net/view/1142512"><img src="https://img.flowergame.net/1142512.png" alt="Visit my Spring Snowflake in Flowergame!" /></a>
-<br>
   <a href="https://flowergame.net/view/1143443"><img src="https://img.flowergame.net/1143443.png" alt="Visit my Snowdrop in Flowergame!" /></a>
 <br>
-🍂 $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ $\color{#F03427}{\text{¯¯}}$ $\color{#FFDE37}{\text{¯¯}}$ $\color{#FFA344}{\text{¯¯}}$ 🍂<br>
+<br>
+❄️ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ ❄️<br>
 </p>
   <p><a href="https://flowergame.net/view/1143944">
   <img alt="Visit my Cornflower in Flowergame!" src="https://img.flowergame.net/1143944.png" />
