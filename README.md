@@ -44,7 +44,7 @@ me a little happy.</p>
   <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/71teCGt.gif">
   <img src="https://imgur.com/71teCGt.gif" width="115">
 </picture><a href="https://flowergame.net/view/1145816"><img src="https://img.flowergame.net/1145816.png" alt="Visit my Christmas Tree in Flowergame!" /></a><br>
-$\color{#5ED2FF}{\text{❄️It's winter!❄️}}$ <br>
+$\color{#B5E8FF}{\text{❄️It's winter!❄️}}$ <br>
   $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$ $\color{#F5F6FF}{\text{¯¯}}$ $\color{#FF1B1B}{\text{¯¯}}$<br>
 <a href="https://flowergame.net/view/1145995"><img src="https://img.flowergame.net/1145995.png" alt="Visit my Christmas wreath in Flowergame!" /></a>
 <a href="https://flowergame.net/view/1145820"><img src="https://img.flowergame.net/1145820.png" alt="Visit my Christmas Tree in Flowergame!" /></a>
